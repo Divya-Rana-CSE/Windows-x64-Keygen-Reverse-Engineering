@@ -328,9 +328,11 @@ Entering `admin` / `2389` into `Crackme.exe` outside the debugger prints `correc
 
 ```
 .
-├── README.md        # This case study
-├── keygen.py        # Python keygen
-└── Screenshots/     # Screenshots used in this write-up
+├── Notes/           # Notes used in this case study for documentation
+├── Report/          # Case study
+├── Screenshots/     # Screenshots used in this write-up
+├── README.md        # About this case study
+└── keygen.py        # Python keygen
 ```
 
 ## Disclaimer
